@@ -1,0 +1,19 @@
+<resources>
+    <color name="brand_primary">#1877F2</color>
+    <color name="brand_primary_dark">#0F5FC7</color>
+    <color name="brand_secondary">#63A4FF</color>
+    <color name="screen_background">#F2F5FB</color>
+    <color name="surface_tint">#EAF2FF</color>
+    <color name="surface_tint_warm">#FFFFFF</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_stroke">#D8E3F3</color>
+    <color name="text_primary">#16233B</color>
+    <color name="text_secondary">#60708A</color>
+    <color name="text_muted">#8D9BB0</color>
+    <color name="preview_background">#DCEBFF</color>
+    <color name="status_saving">#F59E0B</color>
+    <color name="status_pending">#D4B106</color>
+    <color name="status_failed">#C62828</color>
+    <color name="status_resolved">#2E7D32</color>
+    <color name="white">#FFFFFF</color>
+</resources>

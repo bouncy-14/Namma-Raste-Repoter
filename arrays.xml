@@ -1,0 +1,17 @@
+<resources>
+    <string-array name="issue_types">
+        <item>Pothole</item>
+        <item>Streetlight</item>
+    </string-array>
+
+    <string-array name="severity_levels">
+        <item>Low</item>
+        <item>Medium</item>
+        <item>High</item>
+    </string-array>
+
+    <string-array name="account_roles">
+        <item>User</item>
+        <item>Admin</item>
+    </string-array>
+</resources>
